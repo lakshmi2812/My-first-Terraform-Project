@@ -1,0 +1,9 @@
+#Do not commit the following files to git
+
+#All the .terraform.* files
+.terraform/
+.terraform.lock.hcl
+
+#All the terraform state files
+*.tfstate
+*.tfstate.*
