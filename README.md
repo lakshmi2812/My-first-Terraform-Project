@@ -6,7 +6,7 @@
 
 #### Install Terraform:
 Go to this Terraform official tutorial website -> https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli <br>
-Follow the steps specific to your Operating System.
+Follow the steps specific to your Operating System and install Terraform.
 
 #### Clone this project:
 1. Create a new directory on your system: ```mkdir my-first-terraform-project```
